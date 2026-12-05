@@ -1,0 +1,8 @@
+{
+  "name": "lks-web",
+  "deploy": {
+    "install": "test -f index.html",
+    "build": "mkdir -p dist && cp index.html dist/index.html",
+    "output_directory": "dist"
+  }
+}
